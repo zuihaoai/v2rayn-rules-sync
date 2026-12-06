@@ -4,7 +4,7 @@
   "files": [
     {
       "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_ad_only.conf",
-      "input_rules": 55935,
+      "input_rules": 56299,
       "output_groups": 43,
       "skipped_rules": 0,
       "expanded_rule_sets": 0,
@@ -12,7 +12,7 @@
     },
     {
       "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_adb.conf",
-      "input_rules": 56657,
+      "input_rules": 57021,
       "output_groups": 55,
       "skipped_rules": 0,
       "expanded_rule_sets": 0,
@@ -28,7 +28,7 @@
     },
     {
       "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_backcn_ad.conf",
-      "input_rules": 55938,
+      "input_rules": 56302,
       "output_groups": 46,
       "skipped_rules": 0,
       "expanded_rule_sets": 0,
@@ -44,7 +44,7 @@
     },
     {
       "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_cnip_ad.conf",
-      "input_rules": 56327,
+      "input_rules": 56691,
       "output_groups": 52,
       "skipped_rules": 0,
       "expanded_rule_sets": 0,
@@ -52,7 +52,7 @@
     },
     {
       "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_direct_banad.conf",
-      "input_rules": 55936,
+      "input_rules": 56300,
       "output_groups": 44,
       "skipped_rules": 0,
       "expanded_rule_sets": 0,
@@ -60,7 +60,7 @@
     },
     {
       "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_proxy_banad.conf",
-      "input_rules": 55943,
+      "input_rules": 56307,
       "output_groups": 45,
       "skipped_rules": 0,
       "expanded_rule_sets": 0,
@@ -76,7 +76,7 @@
     },
     {
       "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_top500_banlist_ad.conf",
-      "input_rules": 86206,
+      "input_rules": 86570,
       "output_groups": 58,
       "skipped_rules": 0,
       "expanded_rule_sets": 1,
@@ -92,7 +92,7 @@
     },
     {
       "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_top500_whitelist_ad.conf",
-      "input_rules": 56717,
+      "input_rules": 57081,
       "output_groups": 55,
       "skipped_rules": 0,
       "expanded_rule_sets": 1,
